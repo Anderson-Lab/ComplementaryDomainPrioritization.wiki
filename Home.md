@@ -3,7 +3,7 @@ Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!
 1. [Installation](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Installation-Guide)  
   
 2. Prioritization  
-     a. Enrichment Analysis of Secondary Domain  
+     a. Enrichment analysis of secondary domain  
           1. [Pathway enrichment analysis with WebGestalt](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Pathway-Enrichment-Analysis-with-WebGestalt)  
           2. [Gene set enrichment analysis with WebGestalt](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-Set-Enrichment-Analysis-with-WebGestalt)  
      b. Gene list prioritization using enrichment restults  
