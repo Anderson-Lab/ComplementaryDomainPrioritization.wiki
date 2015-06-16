@@ -1,1 +1,1 @@
-Welcome to the GeneListPrioritization wiki!
+Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!
