@@ -16,18 +16,26 @@ hsapiens_entrezgene_protein-coding
 And upload the list either as a text file, or by copy and pasting the identifiers into the window. Then hit enter.
 
 ## Choosing the enrichment analysis
-There are many enrichment analysis choices, but for this example, we are using KEGG Analysis, WikiPathways Analysis, or Transcription Factor Target Analysis. Select one by mousing over the Enrichment Analysis box.
+There are many enrichment analysis choices, but for this example, we are using: 
+```
+KEGG Analysis
+WikiPathways Analysis
+Transcription Factor Target Analysis
+```
+Select one by mousing over the Enrichment Analysis box (note: it is not required to use all three, and the user should be aware of the rationale behind using each one).  
 
 Next a reference set must be specified to enrich against. For this example using proteomic data we will select 
 ```
 hsapiens__entrezgene_protein-coding
 ```
 
-For additional parameters, specify
+For additional parameters, specify:
+```
 Statistical Method: Hypergeometric statistical method  
 Multiple Test Adjustment: BH
 Significance Level: 0.05
 Minimum Number of Genes for a Category: 2
+```
 
 Then hit **Run Enrichment Analysis**.
 
