@@ -3,14 +3,14 @@
 From the previous step, you should have a tsv from the pathway enrichment analysis against the Transcription Factor Target Database. This database is the [**C3: motif gene set database**][1] database which is part of the BROAD Institute's GSEA MSigDB collection. This package uses a local version of the database to retrieve gene lists based on gene set IDs. The current version in this package is based on TRANSFAC (v7.4) which is 615 gene sets. For simplicity here we will refer to this as the TF database.
 
 For this example, we will call this file  
-`TF_protein_enrichment.tsv`
+`tf_protein_enrichment.tsv`
 
 ## Extract pathway IDs from tsv and generate gene list
 
 Place the tsv into your working directory (otherwise specify the path) and extract the gene set labels into a data frame (second column will contain the pathway IDs)
 
 ``` R
-file = "TF_protein_enrichment.tsv"
+file = "tf_protein_enrichment.tsv"
 tf.pathways = load.WebGestalt(file,'TF')
 ```
   
