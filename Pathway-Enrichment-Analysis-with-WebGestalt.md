@@ -1,1 +1,53 @@
 ## Required File
+[WebGestalt (WEB-based GEne SeT AnaLysis Toolkit)][1] is a free online tool which can perform numerous functions, including pathway or gene set enrichment analysis. The current iteration of this package uses WebGestalt to perform the enrichment analysis. Since this example is using proteomic data to prioritize transcriptomic data, the first step is to evaluate the proteomic data. This analysis is beyond the scope of this wiki, but the end product is a list of protein identifications with BH adjusted p-values. Using a 5% FDR cutoff, this results in 437 proteins (which are entrez gene IDs for this example).
+
+## Loading protein list
+Select the organism, which is 
+```
+hspaiens
+```
+Select gene ID type, which is
+```
+hsapiens_entrezgene_protein-coding
+``` 
+  
+   _entrez gene IDs were chosen for this analysis since they seem to be a lowest common denominator when aligning identifications between different analytical pipelines (ex. gene symbols and UniProt accession numbers)_
+  
+And upload the list either as a text file, or by copy and pasting the identifiers into the window. Then hit enter.
+
+## Choosing the Enrichment Analysis
+There are many enrichment analysis choices, but for this example, we are using KEGG Analysis, WikiPathways Analysis, or Transcription Factor Target Analysis. Select one by mousing over the Enrichment Analysis box.
+
+Next a reference set must be specified to enrich against. For this example using proteomic data we will select 
+'''
+hsapiens__entrezgene_protein-coding
+```
+
+For additional parameters, specify
+Statistical Method: Hypergeometric statistical method  
+Multiple Test Adjustment: BH
+Significance Level: 0.05
+Minimum Number of Genes for a Category: 2
+
+Then hit **Run Enrichment Analysis**.
+
+### Side note about WebGestalt
+Once the data has been loaded, there will be information about how many IDs are successfully mapped. In this example, the following is displayed:
+```
+User Data: textAreaUpload.txt. Total number of User IDs: 437. 434 user IDs can unambiguously map to 434 unique Entrez Gene IDs. 3 user IDs were mapped to multiple Entrez Gene IDs or could not be mapped to any Entrez Gene ID. The Enrichment Analysis and GO Slim Classification will be based upon the 434 unique Entrez Gene IDs.
+```
+This indicates that all but 3 protein IDs were successfully mapped. Further information about this mapping can be found in the User ID information table on this main screen, which will provide detailed cross-referenced information about the input, as well as indicate what IDs were not mapped. This can be a useful troubleshooting tool.
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1]: http://bioinfo.vanderbilt.edu/webgestalt/
