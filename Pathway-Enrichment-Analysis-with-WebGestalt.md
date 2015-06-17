@@ -1,4 +1,4 @@
-## Required File
+## Required file
 [WebGestalt (WEB-based GEne SeT AnaLysis Toolkit)][1] is a free online tool which can perform numerous functions, including pathway or gene set enrichment analysis. The current iteration of this package uses WebGestalt to perform the enrichment analysis. Since this example is using proteomic data to prioritize transcriptomic data, the first step is to evaluate the proteomic data. This analysis is beyond the scope of this wiki, but the end product is a list of protein identifications with BH adjusted p-values. Using a 5% FDR cutoff, this results in 437 proteins (which are entrez gene IDs for this example).
 
 ## Loading protein list
@@ -15,11 +15,11 @@ hsapiens_entrezgene_protein-coding
   
 And upload the list either as a text file, or by copy and pasting the identifiers into the window. Then hit enter.
 
-## Choosing the Enrichment Analysis
+## Choosing the enrichment analysis
 There are many enrichment analysis choices, but for this example, we are using KEGG Analysis, WikiPathways Analysis, or Transcription Factor Target Analysis. Select one by mousing over the Enrichment Analysis box.
 
 Next a reference set must be specified to enrich against. For this example using proteomic data we will select 
-'''
+```
 hsapiens__entrezgene_protein-coding
 ```
 
@@ -30,6 +30,9 @@ Significance Level: 0.05
 Minimum Number of Genes for a Category: 2
 
 Then hit **Run Enrichment Analysis**.
+
+## Downloading results
+ An new window will have opened with three options. For our purposes we want to **Export TSV Only**. We can then move this file to our working directory and rename as 
 
 ### Side note about WebGestalt
 Once the data has been loaded, there will be information about how many IDs are successfully mapped. In this example, the following is displayed:
