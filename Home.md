@@ -9,7 +9,7 @@ Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!
   b. Gene list prioritization using enrichment restults
     * [Gene list prioritization using KEGG](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-KEGG-Pathway-Enrichment)
     * [Gene list prioritization using WikiPathways](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-WikiPathways-Pathway-Enrichment)
-    * [Gene list prioritization using Transcription Factor Target](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-Transciption-Factor-Target-Enrichment)  
+    * [Gene list prioritization using Transcription Factor Target Analysis](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-Transciption-Factor-Target-Enrichment)  
 
 3. Filtering  
 
