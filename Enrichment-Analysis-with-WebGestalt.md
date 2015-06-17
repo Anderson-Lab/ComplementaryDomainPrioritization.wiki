@@ -1,5 +1,5 @@
 ## Required file
-[WebGestalt (WEB-based GEne SeT AnaLysis Toolkit)][1] is a free online tool which can perform numerous functions, including pathway or gene set enrichment analysis. The current iteration of this package uses WebGestalt to perform the enrichment analysis. Since this example is using proteomic data to prioritize transcriptomic data, the first step is to evaluate the proteomic data. This analysis is beyond the scope of this wiki, but the end product is a list of protein identifications with BH adjusted p-values. Using a 5% FDR cutoff, this results in 437 proteins (which are entrez gene IDs for this example).
+[WebGestalt (WEB-based GEne SeT AnaLysis Toolkit)][1] is a free online tool which can perform numerous functions, including pathway or gene set enrichment analysis. The current iteration of this package uses WebGestalt to perform the enrichment analysis. Since this example is using proteomic data to prioritize transcriptomic data, the first step is to evaluate the proteomic data. This analysis is beyond the scope of this wiki, but the end product is a list of protein identifications with BH adjusted p-values. Using a 5% FDR cutoff, this results in 437 proteins (which are entrez gene IDs for this example) and can be found [here][2].
 
 ## Loading protein list
 Select the organism, which is 
@@ -52,3 +52,4 @@ This indicates that all but 3 protein IDs were successfully mapped. Further info
 
 
 [1]: http://bioinfo.vanderbilt.edu/webgestalt/
+[2]: https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/blob/master/inst/extdata/WebG%20input.txt
