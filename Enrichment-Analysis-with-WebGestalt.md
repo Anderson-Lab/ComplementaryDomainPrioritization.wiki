@@ -32,7 +32,14 @@ Minimum Number of Genes for a Category: 2
 Then hit **Run Enrichment Analysis**.
 
 ## Downloading results
- An new window will have opened with three options. For our purposes we want to **Export TSV Only**. We can then move this file to our working directory and rename as 
+ An new window will have opened with three options. For our purposes we want to **Export TSV Only**. We can then move this file to our working directory and rename as the following, depending on the test run. 
+```
+kegg_protein_enrichment.tsv
+wiki_protein_enrichment.tsv
+tf_protein_enrichment.tsv
+```
+
+
 
 ### Side note about WebGestalt
 Once the data has been loaded, there will be information about how many IDs are successfully mapped. In this example, the following is displayed:
@@ -40,15 +47,6 @@ Once the data has been loaded, there will be information about how many IDs are 
 User Data: textAreaUpload.txt. Total number of User IDs: 437. 434 user IDs can unambiguously map to 434 unique Entrez Gene IDs. 3 user IDs were mapped to multiple Entrez Gene IDs or could not be mapped to any Entrez Gene ID. The Enrichment Analysis and GO Slim Classification will be based upon the 434 unique Entrez Gene IDs.
 ```
 This indicates that all but 3 protein IDs were successfully mapped. Further information about this mapping can be found in the User ID information table on this main screen, which will provide detailed cross-referenced information about the input, as well as indicate what IDs were not mapped. This can be a useful troubleshooting tool.
-
-
-
-
-
-
-
-
-
 
 
 
