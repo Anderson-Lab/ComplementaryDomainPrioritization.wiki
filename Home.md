@@ -13,5 +13,5 @@ Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!
     * [Gene list prioritization using WikiPathways](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-WikiPathways-Pathway-Enrichment)
     * [Gene list prioritization using MSigDB Transcription Factor Target](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-MSigDB-Transciption-Factor-Target-Enrichment)  
 
-3. Filtering
+3. Filtering  
   a. [Independent filters](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Independent-Filters)  
