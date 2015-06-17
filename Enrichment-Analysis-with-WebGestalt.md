@@ -47,6 +47,10 @@ wiki_protein_enrichment.tsv
 tf_protein_enrichment.tsv
 ```
 
+The following steps will guide you through using these files to prioritize a transcriptomic dataset:  
+[KEGG][3]  
+[Wiki][4]  
+[TF][5] 
 
 
 ### Side note about WebGestalt
@@ -61,3 +65,7 @@ This indicates that all but 3 protein IDs were successfully mapped. Further info
 
 [1]: http://bioinfo.vanderbilt.edu/webgestalt/
 [2]: https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/blob/master/inst/extdata/WebG%20input.txt
+[3]: https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-KEGG-Pathway-Enrichment
+[4]: https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-WikiPathways-Pathway-Enrichment
+[5]: https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-Transciption-Factor-Target-Enrichment
+
