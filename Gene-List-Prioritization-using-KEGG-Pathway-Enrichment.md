@@ -1,6 +1,6 @@
 ## Required File
 
-From the previous step, you should have a tsv from the pathway enrichment analysis against KEGG. For this example, we will call this file  
+From the previous step, you should have a tsv from the pathway enrichment analysis against the KEGG database. For this example, we will call this file  
 `kegg_protein_enrichment.tsv`
 
 ## Extract pathway IDs from tsv and generate gene list
