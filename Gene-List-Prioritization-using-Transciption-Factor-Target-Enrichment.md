@@ -26,7 +26,7 @@ First load the gene data, which in this example will be
 Catteno_array.csv
 ```  
   
-This data (and other example files) can be downloaded from [here][3] in addition to using our R function 
+This data (and other example files) can be downloaded from [here][3] in addition to using our R function:
 ``` R
 download.example.data()
 ```  
