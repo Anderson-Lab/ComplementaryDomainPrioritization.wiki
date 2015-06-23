@@ -20,10 +20,15 @@ KEGGgene.ids = get.genes.kegg(kegg.pathways)
 ## Create prioritized gene list from transcriptomic data
 
 First load the gene data, which in this example will be 
-'Catteno_array.csv'  
-
-This data (and other example files) can be downloaded from [here][1] in addition to using our R function download.example.data().  
-
+```
+Catteno_array.csv
+```  
+  
+This data (and other example files) can be downloaded from [here][1] in addition to using our R function 
+``` R
+download.example.data()
+```  
+  
 The load.gene.data function requires a string pointing to the location of the data file and an integer ≥2 that indicates which column the actual data starts. In this example, it is the fifth column. This will generate two data frames, the second is formatted and transposed version of the original data with a $label column added. 
 
 ``` R
