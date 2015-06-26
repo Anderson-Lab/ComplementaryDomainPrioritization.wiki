@@ -39,6 +39,6 @@ Wikiprioritized.data = list.filter(Catteno.rna$transposed.data,Wikigene.ids)
 
 This data frame will have the transposed data prioritized data from the original transcriptomic data frame. In this example if we wanted to perform statistics on this data we could use the Wikiprioritized.data$label to assign class labels.
 
-In the next step we will apply an [independent filter](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Independent-Filters) to this data.
+In the next step we will apply an [[independent filter|Independent-Filters]] to this data.
 
 [1]: http://freyja.cs.cofc.edu/downloads/ComplementaryDomainPrioritization/
