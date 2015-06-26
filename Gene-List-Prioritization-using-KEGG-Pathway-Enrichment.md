@@ -12,7 +12,7 @@ file = "kegg_protein_enrichment.tsv"
 kegg.pathways = load.WebGestalt(file,'Kegg')
 ```
   
-Now we can use the list of pathways to generate a gene list. By default there is 10 seconds sleep between KEGG requests to not overuse the KEGG server.
+Now we can use the list of pathways to generate a gene list. By default there is a 10 second sleep step between KEGG requests to not overuse the KEGG server.
 ``` R
 KEGGgene.ids = get.genes.kegg(kegg.pathways)
 ```
