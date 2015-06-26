@@ -1,6 +1,6 @@
 Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!  
   
-1. [[Installation|Installation-Guide]]  
+1. [[Installation|Installation Guide]]  
   
 2. Prioritization  
 
