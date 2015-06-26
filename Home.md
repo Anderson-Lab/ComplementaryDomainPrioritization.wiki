@@ -4,13 +4,13 @@ Welcome to the ComplementaryDomainPrioritization (CDP) Wiki!
   
 2. Prioritization  
 
-  a. [[Enrichment analysis of secondary domain with WebGestalt|Enrichment-Analysis-with-WebGestalt]]  
+  a. [[Enrichment analysis of secondary domain with WebGestalt|Enrichment Analysis with WebGestalt]]  
 
   b. Gene list prioritization using enrichment restults
-    * [Gene list prioritization using KEGG](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-KEGG-Pathway-Enrichment)
-    * [Gene list prioritization using WikiPathways](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-WikiPathways-Pathway-Enrichment)
-    * [Gene list prioritization using Transcription Factor Target Analysis](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Gene-List-Prioritization-using-Transciption-Factor-Target-Enrichment)  
+    * [[Gene list prioritization using KEGG|Gene-List-Prioritization-using-KEGG-Pathway-Enrichment]]
+    * [[Gene list prioritization using WikiPathways|Gene-List-Prioritization-using-WikiPathways-Pathway-Enrichment]]
+    * [[Gene list prioritization using Transcription Factor Target Analysis|Gene-List-Prioritization-using-Transciption-Factor-Target-Enrichment]]  
 
 3. Filtering  
 
-  a. [Independent filters](https://github.com/Anderson-Lab/ComplementaryDomainPrioritization/wiki/Independent-Filters)  
+  a. [[Independent filters|Independent-Filters]]  
