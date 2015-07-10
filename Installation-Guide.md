@@ -10,4 +10,4 @@ library(devtools)
 install_github("Anderson-Lab/ComplementaryDomainPrioritization")
 ```
 
-These steps are demonstrated in the [[Tutorial-Notebook]].
+These steps are demonstrated in the [[Tutorial Notebook]].
