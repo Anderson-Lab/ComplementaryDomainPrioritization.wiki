@@ -23,7 +23,7 @@ TFgene.ids = get.genes.tf(tf.pathways)
   
 First load the gene data, which in this example will be 
 ```
-Catteno_array.csv
+Cattaneo_array.csv
 ```  
   
 This data (and other example files) can be downloaded from [here][3] in addition to using our R function:
@@ -34,9 +34,9 @@ download.example.data()
 The load.gene.data function requires a string pointing to the location of the data file and an integer ≥2 that indicates which column the actual data starts. In this example, it is the fifth column. This will generate two data frames, the second is formatted and transposed version of the original data with a $label column added. 
 
 ``` R
-file = "Catteno_array.csv"
-Catteno.rna = load.gene.data(file,5)
-TFprioritized.data = list.filter(Catteno.rna$transposed.data,TFgene.ids)
+file = "Cattaneo_array.csv"
+Cattaneo.rna = load.gene.data(file,5)
+TFprioritized.data = list.filter(Cattaneo.rna$transposed.data,TFgene.ids)
 ```
 
 This data frame will have the transposed data prioritized data from the original transcriptomic data frame. In this example if we wanted to perform statistics on this data we could use the TFprioritized.data$label to assign class labels.
